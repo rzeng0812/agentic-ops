@@ -71,17 +71,48 @@ export const cases: CaseStudy[] = [
     sourceName: "MIT NANDA — The GenAI Divide: State of AI in Business 2025",
   },
   {
-    title: "Agent sprawl as the dominant 2026 enterprise AI risk",
-    org: "Aggregate enterprise data, 2026",
+    title: "94% of IT leaders worry agent sprawl is outpacing control",
+    org: "OutSystems 2026 State of AI Development survey",
     industry: "Cross-industry",
     function: "Governance / Security",
     stage: "Govern",
     summary:
-      "94% of enterprises report AI agent sprawl — agents built independently across teams and frameworks — as a rising security and operational risk, and 82% already have agents or workflows their security team didn't know existed.",
+      "OutSystems surveyed roughly 1,900 global IT leaders between December 2025 and January 2026 on how fast agentic AI is spreading inside their organizations.",
     result:
-      "Only 21% of organizations report a mature governance model, despite 74% planning agentic AI adoption within two years — the gap between adoption speed and governance maturity is the headline risk of the period.",
-    sourceUrl: "https://zylos.ai/research/2026-05-01-ai-agent-governance-compliance-2026/",
-    sourceName: "Zylos Research — AI Agent Governance and Compliance in 2026",
+      "94% are concerned that AI agent sprawl is increasing complexity, technical debt, and security risk, even though 96% already use AI agents in some capacity and only 12% have a centralized platform in place to manage that sprawl.",
+    sourceUrl: "https://www.outsystems.com/news/enterprise-ai-agent-report-2026/",
+    sourceName:
+      "OutSystems — Agentic AI Goes Mainstream in the Enterprise, but 94% Raise Concern About Sprawl (2026 State of AI Development report)",
+  },
+  {
+    title: "82% of enterprises find agents security never knew existed",
+    org: "Cloud Security Alliance / Token Security survey, 2026",
+    industry: "Cross-industry",
+    function: "Governance / Security",
+    stage: "Govern",
+    summary:
+      "The Cloud Security Alliance, in a survey commissioned by Token Security, polled 418 IT and security professionals in January 2026 on their visibility into AI agents running inside their organizations.",
+    result:
+      "82% discovered agents or workflows their security or IT team didn't previously know about in the past year, and 41% said it happened more than once.",
+    sourceUrl:
+      "https://cloudsecurityalliance.org/press-releases/2026/04/21/new-cloud-security-alliance-survey-reveals-82-of-enterprises-have-unknown-ai-agents-in-their-environments",
+    sourceName:
+      "Cloud Security Alliance — New Survey Reveals 82% of Enterprises Have Unknown AI Agents in Their Environments",
+  },
+  {
+    title: "Adoption plans are outrunning governance maturity",
+    org: "Deloitte, State of AI in the Enterprise, 2026",
+    industry: "Cross-industry",
+    function: "Governance / Security",
+    stage: "Govern",
+    summary:
+      "Deloitte surveyed more than 3,000 director-to-C-suite leaders across 24 countries for its 2026 State of AI in the Enterprise report.",
+    result:
+      "74% of companies plan to deploy agentic AI within two years, but only 21% of them report having a mature model for governing autonomous agents — the gap between adoption speed and governance maturity.",
+    sourceUrl:
+      "https://www.deloitte.com/us/en/about/press-room/deloitte-survey-examines-ai-readiness-agentic-ai-success",
+    sourceName:
+      "Deloitte — State of AI in the Enterprise (2026): survey examines AI readiness, agentic AI success",
   },
   {
     title: "First comprehensive agentic AI governance framework",
